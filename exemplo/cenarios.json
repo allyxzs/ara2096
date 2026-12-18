@@ -1,0 +1,4 @@
+[
+ {"name":"Bridge over a gap","shape":"bridge","modules":140,"moduleMm":20,"energyWh":6,"control":"central"},
+ {"name":"Sphere shell","shape":"sphere","modules":150,"moduleMm":15,"energyWh":4,"control":"swarm"}
+]
